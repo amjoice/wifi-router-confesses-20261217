@@ -14,8 +14,9 @@ The sparring, briefly:
   motive never explained the worst-moment timing.
 - Refusing to watch the hero pick the wrong girl again had the
   movie-night grudge, yet no reason to die every single night.
-- The fake-death draft won: a specific time, the worst possible
-  moment, and a motive nobody expects from a router.
+- The fake-death draft won, then was rewritten: a denial up front,
+  the movie's ending as the worst moment, and the ten-second
+  unplug ritual doing the confessing.
 
 Stdlib only. Deterministic: same text every run, no network, no
 input files, no randomness.
@@ -49,13 +50,16 @@ CANDIDATES = (
     "the hero choose the wrong girl again.",
 )
 
-# Winning draft, before tightening: the fake death and the ten-second
-# ritual are the joke, but "so you will finally touch me" states the
-# motive too early and the movie-night grudge is missing.
+# Winning line, tightened after sparring. The draft gave the motive
+# away up front ("so you will finally touch me"); the revision opens
+# with a denial, names the worst moment outright (right before the
+# movie ends), and lets the unplug-count-to-ten ritual carry the
+# motive instead of stating it. "Like you mean it" lands the grudge
+# deadpan in the final four words.
 LINE = (
-    "Every night at 11:47 I fake my death so you will finally "
-    "touch me: unplug me, wait ten seconds, and plug me back in "
-    "like you mean it."
+    "I don't die at 11:47 every night; I fake it right before the "
+    "movie ends, because that's the only time you unplug me, count "
+    "to ten, and plug me back in like you mean it."
 )
 
 MAX_CHARS = 280
